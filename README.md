@@ -13,6 +13,8 @@ Open-source Model Context Protocol (MCP) connector that lets Claude read live da
 
 **Who this is for:** Law firm IT, legal operations teams, tech-forward partners, and engineers at legal tech companies. If you can follow a five-step terminal install, you can use this.
 
+[![clio-mcp MCP server](https://glama.ai/mcp/servers/oktopeak/clio-mcp/badges/score.svg)](https://glama.ai/mcp/servers/oktopeak/clio-mcp)
+
 > [!TIP]
 > **Not a developer? You don't need to be.**
 >
