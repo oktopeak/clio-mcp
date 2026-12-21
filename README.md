@@ -5,7 +5,7 @@
 
 [![Connect Claude to Clio for the whole law firm, 24-second video](docs/own-your-clio-video.jpg)](https://oktopeak.com/clio-mcp/?utm_source=github&utm_medium=readme&utm_campaign=clio-mcp&utm_content=video#video)
 
-*Twenty-six seconds on what the connector does for a whole firm: runs in your own cloud, each person signs in with their own Clio login, one audit log, one automation built each month, $300 a month flat. [Watch it](https://oktopeak.com/clio-mcp/?utm_source=github&utm_medium=readme&utm_campaign=clio-mcp&utm_content=video#video).*
+*Twenty-six seconds on what the connector does for a whole firm: runs in your own cloud, each person signs in with their own Clio login, one audit log, and the firm owns the code. [Watch it](https://oktopeak.com/clio-mcp/?utm_source=github&utm_medium=readme&utm_campaign=clio-mcp&utm_content=video#video).*
 
 Open-source Model Context Protocol (MCP) connector that lets Claude read live data from [Clio](https://www.clio.com) (matters, custom fields, notes, contacts, documents, folders, tasks, calendar, and billing) without copying client information into chat windows. Built for law firms that care about attorney-client privilege, ABA Opinion 512 compliance, and keeping AI workflows inside their existing practice management stack.
 
@@ -20,7 +20,7 @@ Open-source Model Context Protocol (MCP) connector that lets Claude read live da
 >
 > The README below assumes someone comfortable editing a JSON config file. If that's not you or your team, we deploy this for law firms: scoped credentials, audit log wired in, one custom workflow, training. A simpler one-command installer is also planned for v0.2.
 >
-> → **Whole firm? The Firm Plan: $300 a month.** Set up in your own cloud, every attorney signs in with their own login, one audit log, one automation built for you each month, no setup fee, cancel any time. → [oktopeak.com/firm-plan/](https://oktopeak.com/firm-plan/?utm_source=github&utm_medium=readme&utm_campaign=clio-mcp&utm_content=top-tip-firmplan), or [book a 30-min call](https://calendly.com/office-oktopeak/30min?utm_source=github&utm_medium=readme&utm_campaign=clio-mcp&utm_content=top-tip-call)
+> → **Whole firm? We set it up in your own cloud, for one fixed price.** Every person signs in with their own Clio login, there is one audit log, and the firm owns the code. → [oktopeak.com/clio-mcp/](https://oktopeak.com/clio-mcp/?utm_source=github&utm_medium=readme&utm_campaign=clio-mcp&utm_content=top-tip-firm), or [tell us what your firm needs](https://oktopeak.com/book/clio/?utm_source=github&utm_medium=readme&utm_campaign=clio-mcp&utm_content=top-tip-book)
 
 **Jump to:** [Demo](#demo) · [Setup](#setup) · [Available tools](#available-tools) · [Export your whole account](#exporting-your-whole-account) · [Security & compliance](#compliance--security) · [Need it deployed for you?](#need-more-than-the-connector)
 
@@ -391,7 +391,7 @@ You should see your Clio user ID and token expiry time.
 >
 > If the five steps above look like too much, we can deploy it in your firm for you: scoped OAuth credentials, audit log wired into your stack, one custom workflow designed with your team, and training. Most law firms find this is the faster path.
 >
-> → **Whole firm? The Firm Plan: $300 a month.** Set up in your own cloud, every attorney signs in with their own login, one audit log, one automation built for you each month, no setup fee, cancel any time. → [oktopeak.com/firm-plan/](https://oktopeak.com/firm-plan/?utm_source=github&utm_medium=readme&utm_campaign=clio-mcp&utm_content=mid-tip-firmplan), or [book a 30-min scoping call](https://calendly.com/office-oktopeak/30min?utm_source=github&utm_medium=readme&utm_campaign=clio-mcp&utm_content=mid-tip-call)
+> → **Whole firm? We set it up in your own cloud, for one fixed price.** Every person signs in with their own Clio login, there is one audit log, and the firm owns the code. → [oktopeak.com/clio-mcp/](https://oktopeak.com/clio-mcp/?utm_source=github&utm_medium=readme&utm_campaign=clio-mcp&utm_content=mid-tip-firm), or [tell us what your firm needs](https://oktopeak.com/book/clio/?utm_source=github&utm_medium=readme&utm_campaign=clio-mcp&utm_content=mid-tip-book)
 
 ---
 
@@ -787,7 +787,7 @@ The open-source connector handles about 20% of what most firms eventually want f
 
 We help two ways, depending on your scope:
 
-→ **Whole firm? The Firm Plan: $300 a month.** Set up in your own cloud, every attorney signs in with their own login, one audit log, one automation built for you each month, no setup fee, cancel any time. → [oktopeak.com/firm-plan/](https://oktopeak.com/firm-plan/?utm_source=github&utm_medium=readme&utm_campaign=clio-mcp&utm_content=footer-firmplan)
+→ **Whole firm? We set it up in your own cloud, for one fixed price.** Every person signs in with their own Clio login, there is one audit log, and the firm owns the code. → [oktopeak.com/clio-mcp/](https://oktopeak.com/clio-mcp/?utm_source=github&utm_medium=readme&utm_campaign=clio-mcp&utm_content=end-tip-firm), or [tell us what your firm needs](https://oktopeak.com/book/clio/?utm_source=github&utm_medium=readme&utm_campaign=clio-mcp&utm_content=end-tip-book)
 
 → **Legal AI Integration**: For multi-workflow builds, document automation, intake automation, custom AI agents, and full compliance architecture across your stack.
   → [oktopeak.com/services/legal-ai-integration/](https://oktopeak.com/services/legal-ai-integration/?utm_source=github&utm_medium=readme&utm_campaign=clio-mcp&utm_content=footer-svc-legal-ai)
