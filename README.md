@@ -15,6 +15,8 @@ Open-source Model Context Protocol (MCP) connector that lets Claude read live da
 
 [![clio-mcp MCP server](https://glama.ai/mcp/servers/oktopeak/clio-mcp/badges/score.svg)](https://glama.ai/mcp/servers/oktopeak/clio-mcp)
 
+> **Version 3.0 is on the way: Claude opens and reads your Clio documents and saves new ones back.** [Get one email when it ships](https://newsletter.oktopeak.com/subscribe?utm_source=github&utm_medium=readme&utm_campaign=clio-mcp&utm_content=3-0-notify), plus what we learn from other firms running it. Unsubscribe anytime.
+
 > [!TIP]
 > **Not a developer? You don't need to be.**
 >
